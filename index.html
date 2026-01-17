@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sort and reverse number</title>
+</head>
+
+<body>
+    <center>
+        <h1>Sorting in javascript</h1>
+    </center>
+    <h3 id="One-array"></h3>
+    <h3 id="Sorted_values1"></h3>
+    <h3 id="Sorted_values2"></h3>
+
+
+
+    <script>
+        var numbers = [10, 56, 73, 23, 91, 14]
+        document.getElementById("One-array").innerHTML = "Original numbers are [" + numbers + "]"
+        function ascending() {
+            numbers.sort(function (x, y) { return x - y });
+            document.getElementById("Sorted_values1").innerHTML = "Ascending: [" + numbers + "]";
+        }
+        function descending() {
+            numbers.sort(function (x, y) { return y - x });
+            document.getElementById("Sorted_values2").innerHTML = "Descending: [" + numbers + "]";
+        }
+        ascending();
+        descending();
+
+    </script>
+</body>
+
+</html>
